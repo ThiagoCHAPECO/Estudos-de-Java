@@ -24,21 +24,22 @@ public class Main {
             conta = new ContaBanco(numeroConta, nome, depositoInicial);
             System.out.println(conta);
 
-            System.out.println("Coloque o valor que você deseja depositar ?");
-            double valorDeposito = sc.nextDouble();
-            conta.deposito(valorDeposito);
-
-            System.out.println(conta);
-
-            System.out.println("Qual valor você deseja sacar?");
-            double valorSaque = sc.nextDouble();
-            conta.saque(valorSaque);
-
-            System.out.println(conta);
         } else {
             conta= new ContaBanco(numeroConta, nome);
             System.out.println(conta);
         }
+
+
+        System.out.println("Coloque o valor que você deseja depositar ?");
+        double valorDeposito = sc.nextDouble();
+        conta.deposito(valorDeposito);
+
+        System.out.println(conta);
+
+        System.out.println("Qual valor você deseja sacar?");
+        double valorSaque = sc.nextDouble();
+        conta.saque(valorSaque);
+        System.out.println(conta);
 
 
         sc.close();

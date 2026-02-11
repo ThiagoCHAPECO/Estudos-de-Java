@@ -34,7 +34,7 @@ public class ContaBanco {
         return "Conta do Banco " +
                 "Número da Conta " + numeroConta +
                 ", Nome " + nome +
-                ", Deposito inicial " + depositoInicial +
+                ", Valor na Conta " + depositoInicial +
                 ' ';
     }
 
